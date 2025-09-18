@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Mini App de Machine Learning</title>
+  <link rel="stylesheet"  href="style.css">
+  
+
+</head>
+<body>
+
+  <h1>Aprendizado de Máquina Simples</h1>
+
+  <!-- Entrada de dados -->
+  <label>Temperatura (°C):</label>
+  <input type="number" id="tempInput">
+  <label>Gostou do sorvete?</label>
+  <select id="likeInput">
+    <option value="1">Sim</option>
+    <option value="0">Não</option>
+  </select>
+  <button onclick="addData()">Adicionar Dados</button>
+
+  <br><br>
+  <button onclick="trainModel()">Treinar Modelo</button>
+  <br><br>
+  <label>Prever com temperatura:</label>
+  <input type="number" id="predictInput">
+  <button onclick="predict()">Prever</button>
+
+  <div id="output"></div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
